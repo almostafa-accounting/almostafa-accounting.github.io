@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="شيتات إكسيل محاسبية جاهزة بالعربي: دفتر يومية، ميزان مراجعة، قائمة دخل، ميزانية عمومية، تسوية بنك، إهلاك، رواتب. بمعادلات شغالة ومربوطة ببعض.">
+<title>شيتات الإكسيل المحاسبية — محاسبة من الصفر</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#faf7f2;color:#2b2118;line-height:1.8}
+.w{max-width:720px;margin:0 auto;padding:26px 16px 60px}
+.hero{text-align:center;padding:18px 8px 4px}
+h1{font-size:27px;margin:8px 0 6px}
+.sub{color:#6b5d4f;margin:0 0 18px;font-size:15px}
+.card{background:#fff;border:1px solid #e6dccd;border-radius:16px;padding:18px 20px;margin-top:18px}
+.card h2{font-size:17px;margin:0 0 10px}
+.in{width:100%;padding:12px 14px;border:1px solid #cdbfae;border-radius:10px;font:inherit;direction:ltr;text-align:center;letter-spacing:1px}
+.btn{width:100%;margin-top:10px;background:#9a6b2f;color:#fff;border:0;border-radius:10px;padding:12px;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{background:#85592a}
+.err{color:#b42318;font-size:14px;margin-top:8px;min-height:20px}
+.hint{color:#8a7c6d;font-size:13px;margin-top:6px}
+.item{border:1px solid #eee3d3;border-radius:12px;padding:12px 14px;margin:10px 0;background:#fffdf9}
+.item b{display:block;font-size:16px}
+.item span{color:#6b5d4f;font-size:13.5px;display:block;margin-top:2px}
+.item a{display:inline-block;margin-top:9px;background:#f0e6d6;color:#7a5320;text-decoration:none;font-weight:700;font-size:14px;padding:8px 16px;border-radius:9px}
+.item a:hover{background:#e6d8c2}
+.small{color:#8a7c6d;font-size:13px}
+.foot{text-align:center;color:#8a7c6d;font-size:12.5px;margin-top:26px}
+.hide{display:none}
+ul{margin:6px 0;padding-inline-start:20px}
+li{margin:3px 0;font-size:14px}
+
+.sum{cursor:pointer;font-weight:700;font-size:15px}
+.steps{margin:6px 0 12px}
+.steps li{font-size:14.5px;margin:6px 0}
+.wa{display:block;text-align:center;background:#1f8f4e;color:#fff;text-decoration:none;font-weight:700;padding:13px;border-radius:12px;margin-top:10px}
+.wa:hover{background:#1a7a43}
+.wa.ghost{background:#f0e6d6;color:#7a5320}
+.tiers{display:grid;gap:16px;margin-top:20px}
+.tier{border:1px solid #e6dccd;border-radius:14px;padding:16px 14px 14px;background:#fffdf9;position:relative}
+.tier h3{margin:0 0 8px;font-size:16px}
+.tier ul{margin:0 0 10px;padding-inline-start:18px}
+.tier.best{border-color:#9a6b2f;background:#fdf6ea;margin-top:6px}
+.badge{position:absolute;top:-11px;inset-inline-start:14px;background:#9a6b2f;color:#fff;font-size:12px;padding:3px 10px;border-radius:999px}
+.price{margin-top:6px;font-weight:700;color:#7a5320;font-size:15px;background:#f0e6d6;display:inline-block;padding:6px 12px;border-radius:9px}
+.q{border-top:1px solid #f0e6d6;padding:9px 0}
+.q:first-of-type{border-top:0}
+.q summary{cursor:pointer;font-weight:600;font-size:14.5px}
+.q p{margin:6px 0 0;font-size:14px;color:#5b4c3d}
+.float{position:fixed;inset-inline-end:14px;bottom:14px;background:#1f8f4e;color:#fff;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.18);z-index:9}
+
+</style>
+</head>
+<body>
+<div class="w">
+<div class="hero">
+<h1>شيتات الإكسيل المحاسبية</h1>
+<p class="sub">محاسبة من الصفر — شيتات جاهزة بمعادلات شغالة، بالعربي ومن اليمين للشمال.</p>
+</div>
+
+<div class="card" id="offer">
+<h2>إزاي تشتري</h2>
+<ol class="steps">
+<li>ابعت كلمة <b>حزمة</b> على واتساب من الزرار اللي تحت.</li>
+<li>أبعتلك السعر والتفاصيل، وتدفع على <b>إنستاباي</b> أو <b>فودافون كاش</b>.</li>
+<li>بعد ما تدفع، يوصلك على نفس المحادثة الملف المقفول وكلمة السر بتاعته، وكود الدخول للصفحة.</li>
+</ol>
+<a class="wa" href="https://wa.me/201553241888">كلمني على واتساب</a>
+<p class="small" style="margin:10px 0 0">الدفع مرة واحدة، والشيتات تبقى معاك على طول. مفيش اشتراك شهري.</p>
+</div>
+
+<div class="card" id="prices">
+<h2>الباقات</h2>
+<div class="tiers">
+<div class="tier">
+<h3>الحزمة الأساسية</h3>
+<ul>
+<li>الستة شيتات كلها + شيت الفهرس</li>
+<li>فيديو شرح لكل شيت</li>
+<li>تحديثات مجانية</li>
+</ul>
+<div class="price">السعر: كلمني</div>
+</div>
+<div class="tier best">
+<div class="badge">الأنسب لمعظم الناس</div>
+<h3>الحزمة + متابعة شهر</h3>
+<ul>
+<li>كل اللي في الأساسية</li>
+<li>واتساب معايا 30 يوم لأي سؤال</li>
+<li>أظبطلك الشيت على شركتك مرة واحدة</li>
+</ul>
+<div class="price">السعر: كلمني</div>
+</div>
+<div class="tier">
+<h3>باقة المكتب</h3>
+<ul>
+<li>3 نسخ لـ 3 أجهزة</li>
+<li>متابعة 3 شهور</li>
+<li>للمكاتب اللي بتشتغل لأكتر من عميل</li>
+</ul>
+<div class="price">السعر: كلمني</div>
+</div>
+</div>
+<p class="small" style="margin:12px 0 0">الأسعار بتتعلن قريب، وأول دفعة بتاخد أقل سعر. السعر النهائي بيوصلك في المحادثة قبل ما تدفع أي حاجة.</p>
+</div>
+
+<div class="card" id="free">
+<h2>جرّب قبل ما تشتري</h2>
+<p class="small" style="margin:0 0 10px">في ملف مجاني: دفتر اليومية وميزان المراجعة، بيفتح من غير كود ولا كلمة سر. نزّله وجرّبه، ولو عايز الحزمة كلها ابعتلي كلمة <b>حزمة</b> على واتساب.</p>
+<a class="wa ghost" href="daftar-alyawmiya-w-mizan-al-murajaa.xlsx" download>نزّل الملف المجاني (إكسيل)</a>
+</div>
+
+<details class="card" id="gate">
+<summary class="sum">عندك كود؟ اضغط هنا ودخّله</summary>
+<p class="small" style="margin:0 0 8px">الصفحة دي لكود الدخول. اكتب الكود اللي معاك وهتفتح الشيتات.</p>
+<input id="code" class="in" type="text" placeholder="الكود" autocomplete="off" spellcheck="false">
+<button class="btn" id="go" type="button">دخول</button>
+<div class="err" id="msg"></div>
+</details>
+
+<div class="card hide" id="lib">
+<h2>الشيتات</h2>
+<p class="small" style="margin:0 0 10px">الملفات دي مقفولة بكلمة سر. نزّل الملف، وأول ما تفتحه إكسل أو WPS هيطلب منك كلمة السر، وهي اللي بتوصلك على واتساب بعد الشراء. الملف مش هيتفتح من غيرها.</p>
+<div id="list"></div>
+<div class="small" style="margin-top:12px">الملفات محمية بتشفير AES-256 (نفس تشفير إكسل نفسه). بتفتح في إكسل على ويندوز أو أندرويد، أو في WPS Office. جوجل شيتس مش بيفتح الملفات المقفولة، فلو معندكش إكسل افتحها بـ WPS.</div>
+</div>
+
+<div class="card hide" id="after">
+<h2>اللي جوه الحزمة</h2>
+<ul>
+<li>دليل الحسابات — أكواد وأنواع الحسابات (لحد 60 حساب).</li>
+<li>دفتر اليومية — 90 سطر، بمدين ودائن وخانة توازن بتقولك القيد مظبوط ولا لأ.</li>
+<li>ميزان المراجعة — بيتكوّن لوحده من اليومية، وبيتحقق إن المدين = الدائن.</li>
+<li>قائمة الدخل — إيرادات وتكلفة مبيعات ومصروفات، وصافي الربح لوحده.</li>
+<li>الميزانية العمومية — الأصول = الالتزامات + حقوق الملكية، وصافي الربح بينزل لحقوق الملكية تلقائيًا.</li>
+<li>تسوية البنك، جدول الإهلاك، كشف الرواتب — ومربوطين بالقيود في اليومية.</li>
+</ul>
+<p class="small" style="margin:10px 0 0">الأرقام اللي في الشيتات تجريبية للتعليم. نسبة ض.ق.م 14% بمصدرها المكتوب في شيت الفهرس (قانون 149 لسنة 2026). التأمينات وضريبة كسب العمل خانات إدخال يدوي، بتحسبها حسب القانون الساري عليك.</p>
+</div>
+
+<div class="card" id="faq">
+<h2>أسئلة بتتكرر</h2>
+<details class="q"><summary>بتفتح على جوجل شيتس؟</summary><p>لأ. الملفات مقفولة بكلمة سر، وجوجل شيتس مش بيفتح الملفات المقفولة. تفتحها بإكسل على ويندوز أو أندرويد، أو بـ WPS Office.</p></details>
+<details class="q"><summary>السعر لمرة واحدة ولا اشتراك؟</summary><p>مرة واحدة. مفيش اشتراك شهري ومفيش تجديد.</p></details>
+<details class="q"><summary>الملف مش فتح معايا، أعمل إيه؟</summary><p>كلمني على واتساب. لو الكلمة مش شغالة أو الملف مش بيفتح، بتظبط معاك في نفس اليوم.</p></details>
+<details class="q"><summary>ينفع أعدّل الشيتات على شركتي؟</summary><p>أيوه. بعد كلمة السر الملف مفتوح، تعدّل فيه براحتك.</p></details>
+<details class="q"><summary>في دعم بعد الشراء؟</summary><p>في باقة فيها متابعة شهر، وفيها برضه باقة المكتب بمتابعة 3 شهور. أي سؤال على واتساب.</p></details>
+</div>
+
+<p class="foot">محاسبة من الصفر — <a href="https://www.youtube.com/@mahasbaminelsifr" style="color:#9a6b2f">يوتيوب</a> · <a href="https://www.tiktok.com/@behindthedoor27" style="color:#9a6b2f">تيك توك</a> · <a href="https://www.facebook.com/profile.php?id=61597372169500" style="color:#9a6b2f">فيسبوك</a> · <a href="https://wa.me/201553241888" style="color:#9a6b2f">واتساب</a></p>
+</div>
+
+<a class="float" href="https://wa.me/201553241888">واتساب</a>
+
+<script>
+var DATA="W3sidCI6ICLYp9mE2K3YstmF2Kkg2KfZhNmD2KfZhdmE2Kkg4oCUINmh2aAg2LTZitiq2KfYqiDZhdiq2LHYp9io2LfYqSIsICJkIjogItiv2YTZitmEINin2YTYrdiz2KfYqNin2KrYjCDYr9mB2KrYsSDYp9mE2YrZiNmF2YrYqdiMINmF2YrYstin2YYg2KfZhNmF2LHYp9is2LnYqdiMINmC2KfYptmF2Kkg2KfZhNiv2K7ZhNiMINin2YTZhdmK2LLYp9mG2YrYqSDYp9mE2LnZhdmI2YXZitip2Iwg2KrYs9mI2YrYqSDYp9mE2KjZhtmD2Iwg2KzYr9mI2YQg2KfZhNil2YfZhNin2YPYjCDZg9i02YEg2KfZhNix2YjYp9iq2KjYjCDYp9mE2YHZh9ix2LMg2YjYt9ix2YrZgtipINin2YTYp9iz2KrYrtiv2KfZhSDigJQg2YPZhNmH2Kcg2YXYsdio2YjYt9ipINio2YXYudin2K/ZhNin2KouIiwgInUiOiAiMTMtYTkxZjRjN2QyZTYwLnhsc3giLCAicyI6ICI0MiDZg9mK2YTZiCIsICJuIjogIti02YrYqtin2Kot2KfZhNmF2K3Yp9iz2KjYqS3Yp9mE2K3YstmF2Kkt2KfZhNmD2KfZhdmE2KkueGxzeCJ9LCB7InQiOiAi2KrYs9mI2YrYqSDYp9mE2KjZhtmDIiwgImQiOiAi2LTZitiqINmI2KfYrdivOiDYsdi12YrYryDYp9mE2YPYtNmB2Iwg2KfZhNil2YrYr9in2LnYp9iqINmB2Yog2KfZhNi32LHZitmC2Iwg2KfZhNi02YrZg9in2Kog2KfZhNmF2LnZhNmC2KnYjCDZiNin2YTZgdix2YIg2KjZitiq2K3Ys9ioINmE2YjYrdiv2YcuIiwgInUiOiAiMS0zYzU4YjFkOTA3YWYueGxzeCIsICJzIjogIjEyINmD2YrZhNmIIiwgIm4iOiAi2KrYs9mI2YrYqS3Yp9mE2KjZhtmDLnhsc3gifSwgeyJ0IjogItis2K/ZiNmEINin2YTYpdmH2YTYp9mDIiwgImQiOiAi2KXZh9mE2KfZgyDYp9mE2KPYtdmI2YQg2KjYp9mE2YLYs9i3INin2YTYq9in2KjYqtiMINio2KXYrNmF2KfZhNmKINil2YfZhNin2YMg2KfZhNmB2KrYsdipINin2YTZhNmKINmK2KrYrdmI2YQg2YTZgtmK2K8uIiwgInUiOiAiMTctZTI0ZDZhOGI1MWMzLnhsc3giLCAicyI6ICIxMiDZg9mK2YTZiCIsICJuIjogItis2K/ZiNmELdin2YTYpdmH2YTYp9mDLnhsc3gifSwgeyJ0IjogItmD2LTZgSDYp9mE2LHZiNin2KrYqCIsICJkIjogItin2YTYo9iz2KfYs9mKINmI2KfZhNio2K/ZhNin2Kog2YjYp9mE2KXYttin2YHZitiMINin2YTYqtij2YXZitmG2KfYqiDZiNin2YTYttix2YrYqNipINmI2KfZhNiu2LXZiNmF2KfYqtiMINmI2KfZhNi12KfZgdmKINmE2YPZhCDZhdmI2LjZgS4iLCAidSI6ICIxOC03YjBmOTNjZTRhMTUueGxzeCIsICJzIjogIjEyINmD2YrZhNmIIiwgIm4iOiAi2YPYtNmBLdin2YTYsdmI2KfYqtioLnhsc3gifV0=";
+var CODE="mizan-2026";
+function load(){
+  var raw=atob(DATA.replace(/\s/g,''));
+  var bytes=new Uint8Array(raw.length);
+  for(var i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+function show(){
+  var files=load(), box=document.getElementById('list');
+  box.innerHTML=files.map(function(f){
+    return '<div class="item"><b>'+f.t+'</b><span>'+f.d+'</span>'+
+           '<a href="'+f.u+'" download="'+f.n+'">تحميل — '+f.s+'</a></div>';
+  }).join('');
+  document.getElementById('gate').classList.add('hide');
+  document.getElementById('lib').classList.remove('hide');
+  document.getElementById('after').classList.remove('hide');
+}
+function check(){
+  var v=document.getElementById('code').value.trim().toLowerCase();
+  if(v===CODE){ try{sessionStorage.setItem('xl-ok','1')}catch(e){} show(); }
+  else { document.getElementById('msg').textContent='الكود غلط. راجع الكود اللي معاك وجرب تاني.'; }
+}
+document.getElementById('go').addEventListener('click',check);
+document.getElementById('code').addEventListener('keydown',function(e){if(e.key==='Enter')check();});
+try{ if(sessionStorage.getItem('xl-ok')==='1') show(); }catch(e){}
+</script>
+</body>
+</html>
+
