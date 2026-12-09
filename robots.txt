@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://almostafa-accounting.github.io/sitemap.xml
