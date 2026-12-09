@@ -55,8 +55,8 @@ li{margin:3px 0;font-size:14px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"Person","@id":"https://mohamed0mostafa30-spec.github.io/excel.html#person","name":"Al Mostafa for Accounting","alternateName":"Almostafa Accounting","description":"شيتات إكسل وحلول محاسبية وشرح للمحاسبة من الصفر.","knowsAbout":["المحاسبة","إكسل","ميزان المراجعة","القوائم المالية"],"url":"https://mohamed0mostafa30-spec.github.io/excel.html"},
- {"@type":"Organization","@id":"https://mohamed0mostafa30-spec.github.io/excel.html#org","name":"محاسبة من الصفر","alternateName":"Mohasaba Men El Sefr","founder":{"@id":"https://mohamed0mostafa30-spec.github.io/excel.html#person"},"url":"https://mohamed0mostafa30-spec.github.io/excel.html","sameAs":["https://www.youtube.com/@almostafa-accounting","https://www.tiktok.com/@behindthedoor27","https://www.facebook.com/almostafaaccounting/"]}]}
+ {"@type":"Person","@id":"https://almostafa-accounting.github.io/excel.html#person","name":"Al Mostafa for Accounting","alternateName":"Almostafa Accounting","description":"شيتات إكسل وحلول محاسبية وشرح للمحاسبة من الصفر.","knowsAbout":["المحاسبة","إكسل","ميزان المراجعة","القوائم المالية"],"url":"https://almostafa-accounting.github.io/excel.html"},
+ {"@type":"Organization","@id":"https://almostafa-accounting.github.io/excel.html#org","name":"محاسبة من الصفر","alternateName":"Mohasaba Men El Sefr","founder":{"@id":"https://almostafa-accounting.github.io/excel.html#person"},"url":"https://almostafa-accounting.github.io/excel.html","sameAs":["https://www.youtube.com/@almostafa-accounting","https://www.tiktok.com/@behindthedoor27","https://www.facebook.com/almostafaaccounting/"]}]}
 </script>
 </head>
 <body>
@@ -85,7 +85,7 @@ li{margin:3px 0;font-size:14px}
 <div class="tier">
 <h3>الحزمة الأساسية</h3>
 <ul>
-<li>الستة شيتات كلها + شيت الفهرس</li>
+<li>الاتناشر شيت كلهم + شيت الفهرس</li>
 <li>فيديو شرح لكل شيت</li>
 <li>تحديثات مجانية</li>
 </ul>
@@ -120,7 +120,7 @@ li{margin:3px 0;font-size:14px}
 <a class="wa ghost" href="daftar-alyawmiya-w-mizan-al-murajaa.xlsx" download>نزّل الملف المجاني (إكسيل)</a>
 </div>
 
-<details class="card" id="gate">
+<details class="card hide" id="gate">
 <summary class="sum">عندك كود؟ اضغط هنا ودخّله</summary>
 <p class="small" style="margin:0 0 8px">الصفحة دي لكود الدخول. اكتب الكود اللي معاك وهتفتح الشيتات.</p>
 <input id="code" class="in" type="text" placeholder="الكود" autocomplete="off" spellcheck="false">
@@ -128,10 +128,16 @@ li{margin:3px 0;font-size:14px}
 <div class="err" id="msg"></div>
 </details>
 
-<div class="card hide" id="lib">
+<div class="card" id="lib">
 <h2>الشيتات</h2>
-<p class="small" style="margin:0 0 10px">الملفات دي مقفولة بكلمة سر. نزّل الملف، وأول ما تفتحه إكسل أو WPS هيطلب منك كلمة السر، وهي اللي بتوصلك على واتساب بعد الشراء. الملف مش هيتفتح من غيرها.</p>
+<p class="small" style="margin:0 0 10px">الشيتات بتتحدّث دلوقتي، كلّمني على واتساب وأبعتهالك.</p>
+<a class="wa ghost" href="https://wa.me/201553241888">كلّمني على واتساب</a>
 <div id="list"></div>
+<ul class="small" style="margin:10px 0 0;line-height:1.9">
+<li>الفهرس ودليل الحسابات ودفتر اليومية وميزان المراجعة والقوائم المالية.</li>
+<li>تسوية البنك، جدول الإهلاك، كشف الرواتب.</li>
+<li>المخازن، كشف حساب عميل ومورد، دليل العملاء والموردين، المرتبات المصري، الخزنة والبنك، العهد، اليومية الأمريكية والفرنسية.</li>
+</ul>
 <div class="small" style="margin-top:12px">الملفات محمية بتشفير AES-256 (نفس تشفير إكسل نفسه). بتفتح في إكسل على ويندوز أو أندرويد، أو في WPS Office. جوجل شيتس مش بيفتح الملفات المقفولة، فلو معندكش إكسل افتحها بـ WPS.</div>
 </div>
 
@@ -144,6 +150,13 @@ li{margin:3px 0;font-size:14px}
 <li>قائمة الدخل — إيرادات وتكلفة مبيعات ومصروفات، وصافي الربح لوحده.</li>
 <li>الميزانية العمومية — الأصول = الالتزامات + حقوق الملكية، وصافي الربح بينزل لحقوق الملكية تلقائيًا.</li>
 <li>تسوية البنك، جدول الإهلاك، كشف الرواتب — ومربوطين بالقيود في اليومية.</li>
+<li>المخازن — حركة الصنف وتقييم آخر المدة بالمتوسط المرجح.</li>
+<li>كشف حساب عميل ومورد — حركة الطرف والرصيد الجاري وكشف الحساب.</li>
+<li>دليل العملاء والموردين — الأرصدة الافتتاحية والمدين والدائن لكل طرف.</li>
+<li>المرتبات المصري — المستحق والاستقطاعات والسلف.</li>
+<li>الخزنة والبنك — كل حركة نقدية والرصيد بعدها.</li>
+<li>العهد ومصروفاتها.</li>
+<li>اليومية الأمريكية والفرنسية — نسختين لنفس القيود حسب النظام اللي بتشتغل بيه.</li>
 </ul>
 <p class="small" style="margin:10px 0 0">الأرقام اللي في الشيتات تجريبية للتعليم. نسبة ض.ق.م 14% بمصدرها المكتوب في شيت الفهرس (قانون 149 لسنة 2026). التأمينات وضريبة كسب العمل خانات إدخال يدوي، بتحسبها حسب القانون الساري عليك.</p>
 </div>
@@ -163,7 +176,7 @@ li{margin:3px 0;font-size:14px}
 <a class="float" href="https://wa.me/201553241888">واتساب</a>
 
 <script>
-var DATA="W3sidCI6ICLYp9mE2K3YstmF2Kkg2KfZhNmD2KfZhdmE2Kkg4oCUINmh2aAg2LTZitiq2KfYqiDZhdiq2LHYp9io2LfYqSIsICJkIjogItiv2YTZitmEINin2YTYrdiz2KfYqNin2KrYjCDYr9mB2KrYsSDYp9mE2YrZiNmF2YrYqdiMINmF2YrYstin2YYg2KfZhNmF2LHYp9is2LnYqdiMINmC2KfYptmF2Kkg2KfZhNiv2K7ZhNiMINin2YTZhdmK2LLYp9mG2YrYqSDYp9mE2LnZhdmI2YXZitip2Iwg2KrYs9mI2YrYqSDYp9mE2KjZhtmD2Iwg2KzYr9mI2YQg2KfZhNil2YfZhNin2YPYjCDZg9i02YEg2KfZhNix2YjYp9iq2KjYjCDYp9mE2YHZh9ix2LMg2YjYt9ix2YrZgtipINin2YTYp9iz2KrYrtiv2KfZhSDigJQg2YPZhNmH2Kcg2YXYsdio2YjYt9ipINio2YXYudin2K/ZhNin2KouIiwgInUiOiAiMTMtYTkxZjRjN2QyZTYwLnhsc3giLCAicyI6ICI0MiDZg9mK2YTZiCIsICJuIjogIti02YrYqtin2Kot2KfZhNmF2K3Yp9iz2KjYqS3Yp9mE2K3YstmF2Kkt2KfZhNmD2KfZhdmE2KkueGxzeCJ9LCB7InQiOiAi2KrYs9mI2YrYqSDYp9mE2KjZhtmDIiwgImQiOiAi2LTZitiqINmI2KfYrdivOiDYsdi12YrYryDYp9mE2YPYtNmB2Iwg2KfZhNil2YrYr9in2LnYp9iqINmB2Yog2KfZhNi32LHZitmC2Iwg2KfZhNi02YrZg9in2Kog2KfZhNmF2LnZhNmC2KnYjCDZiNin2YTZgdix2YIg2KjZitiq2K3Ys9ioINmE2YjYrdiv2YcuIiwgInUiOiAiMS0zYzU4YjFkOTA3YWYueGxzeCIsICJzIjogIjEyINmD2YrZhNmIIiwgIm4iOiAi2KrYs9mI2YrYqS3Yp9mE2KjZhtmDLnhsc3gifSwgeyJ0IjogItis2K/ZiNmEINin2YTYpdmH2YTYp9mDIiwgImQiOiAi2KXZh9mE2KfZgyDYp9mE2KPYtdmI2YQg2KjYp9mE2YLYs9i3INin2YTYq9in2KjYqtiMINio2KXYrNmF2KfZhNmKINil2YfZhNin2YMg2KfZhNmB2KrYsdipINin2YTZhNmKINmK2KrYrdmI2YQg2YTZgtmK2K8uIiwgInUiOiAiMTctZTI0ZDZhOGI1MWMzLnhsc3giLCAicyI6ICIxMiDZg9mK2YTZiCIsICJuIjogItis2K/ZiNmELdin2YTYpdmH2YTYp9mDLnhsc3gifSwgeyJ0IjogItmD2LTZgSDYp9mE2LHZiNin2KrYqCIsICJkIjogItin2YTYo9iz2KfYs9mKINmI2KfZhNio2K/ZhNin2Kog2YjYp9mE2KXYttin2YHZitiMINin2YTYqtij2YXZitmG2KfYqiDZiNin2YTYttix2YrYqNipINmI2KfZhNiu2LXZiNmF2KfYqtiMINmI2KfZhNi12KfZgdmKINmE2YPZhCDZhdmI2LjZgS4iLCAidSI6ICIxOC03YjBmOTNjZTRhMTUueGxzeCIsICJzIjogIjEyINmD2YrZhNmIIiwgIm4iOiAi2YPYtNmBLdin2YTYsdmI2KfYqtioLnhsc3gifV0=";
+var DATA="W10=";
 var CODE="mizan-2026";
 function load(){
   var raw=atob(DATA.replace(/\s/g,''));
