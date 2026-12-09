@@ -24,7 +24,7 @@
 <meta name="twitter:title" content="المصطفى للحسابات | برنامج محاسبة وشيتات إكسل">
 <meta name="twitter:description" content="برنامج محاسبة ميزان برو للويب والويندوز، 12 شيت إكسل جاهز، وشرح محاسبة من الصفر.">
 <meta name="twitter:image" content="https://almostafa-accounting.github.io/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0e'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Tahoma,Arial' text-anchor='middle' fill='%23d4af37'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0e'/%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 13v37'/%3E%3Cpath d='M20 50h24'/%3E%3Cpath d='M12 22h40'/%3E%3Cpath d='M12 22 6 34h12z'/%3E%3Cpath d='M52 22 46 34h12z'/%3E%3C/g%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://almostafa-accounting.github.io/#org","name":"Al Mostafa for Accounting","alternateName":["المصطفى للحسابات","المصطفى للمحاسبة","Almostafa Accounting"],"url":"https://almostafa-accounting.github.io/","logo":"https://almostafa-accounting.github.io/og.png","image":"https://almostafa-accounting.github.io/og.png","description":"برامج محاسبة وشيتات إكسل وشرح للمحاسبة من الصفر.","knowsAbout":["محاسبة","إكسل","برنامج محاسبة","ميزان المراجعة","القوائم المالية"],"sameAs":["https://www.youtube.com/@almostafa-accounting","https://www.tiktok.com/@behindthedoor27","https://www.facebook.com/almostafaaccounting/"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","telephone":"+201553241888","availableLanguage":["ar"],"url":"https://wa.me/201553241888"}]},{"@type":"WebSite","@id":"https://almostafa-accounting.github.io/#website","url":"https://almostafa-accounting.github.io/","name":"المصطفى للحسابات | Al Mostafa for Accounting","inLanguage":"ar","publisher":{"@id":"https://almostafa-accounting.github.io/#org"}}]}
 </script>
@@ -68,7 +68,7 @@ h1 em{font-style:normal;color:#f0d47a}
 .chips li{font-size:12.5px;color:#a09a8e;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:5px 12px;background:rgba(255,255,255,.02)}
 
 /* sections */
-section{padding:34px 0 6px}
+section{padding:34px 0 6px;scroll-margin-top:64px}
 h2{font-size:22px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
 h2::before{content:"";width:4px;height:22px;border-radius:3px;background:linear-gradient(180deg,#f0d47a,#c9a227);display:inline-block}
 .secsub{color:#9d978a;font-size:13.5px;margin:0 0 18px}
@@ -85,7 +85,8 @@ ul.list li::before{content:"";position:absolute;inset-inline-start:4px;top:11px;
 .note a{color:#c9b071}
 
 /* apps grid */
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}#channels .grid{grid-template-columns:repeat(3,1fr)}}
 .app{display:flex;flex-direction:column;background:linear-gradient(180deg,#16161a,#111114);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:18px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
 .app:hover{border-color:rgba(212,175,55,.45);transform:translateY(-2px)}
 .app .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#0c0c0e;background:linear-gradient(160deg,#f0d47a,#c9a227);margin-bottom:12px;font-size:16px}
@@ -126,7 +127,7 @@ footer a:hover{color:#f0d47a}
 <header class="top">
   <div class="bar wrap">
     <a class="brand" href="./">
-      <span class="mark">م</span>
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5v14"/><path d="M7.5 20.5h9"/><path d="M4 8h16"/><path d="M4 8 1.8 13.2h4.4z"/><path d="M20 8l-2.2 5.2h4.4z"/></svg></span>
       <span class="bname">Al Mostafa<span>FOR ACCOUNTING</span></span>
     </a>
     <nav>
@@ -156,14 +157,14 @@ footer a:hover{color:#f0d47a}
   </section>
 
   <section id="mizan" class="wrap">
-    <h2>ميزان برو — برنامج المحاسبة</h2>
+    <h2>ميزان برو: برنامج المحاسبة</h2>
     <p class="secsub">برنامج محاسبة كامل بالعربي: من الفاتورة لحد الميزانية، وبيشتغل من نفس اللينك على الموبايل والكمبيوتر.</p>
     <div class="card feat">
       <span class="tag">الأحدث</span>
       <h3>ميزان برو</h3>
       <p>مبيعات ومشتريات، مخازن وأصناف، خزينة وبنوك وشيكات، عملاء وموردين، رواتب، أصول ثابتة، مشاريع وتكاليف، وتقارير وقوائم مالية مربوطة ببعض. بياناتك بتتزامن بين أجهزتك في النسخة الأونلاين، والنسخة المكتبية بتشتغل بدون إنترنت وبياناتها على جهازك.</p>
       <ul class="list">
-        <li>دخول بكود الشركة واسم المستخدم — كل شركة بياناتها لوحدها.</li>
+        <li>دخول بكود الشركة واسم المستخدم، وكل شركة بياناتها لوحدها.</li>
         <li>فواتير وسندات وقيود يومية بترحيل تلقائي لميزان المراجعة والقوائم المالية.</li>
         <li>جرّب 30 يوم من غير ما تسجّل بيانات دفع.</li>
       </ul>
@@ -196,13 +197,13 @@ footer a:hover{color:#f0d47a}
         <span class="go">افتح البرنامج</span>
       </a>
       <a class="app" href="https://almostafa-accounting.github.io/mizan-pro/analyzer/">
-        <span class="ico">٪</span>
+        <span class="ico">%</span>
         <b>محلل بيبو</b>
         <span>ارفع ملف Excel أو CSV واطلع بتقرير ورسومات في ثواني. الملف بيتحلل على جهازك ومبيروحش أي سيرفر.</span>
         <span class="go">افتح البرنامج</span>
       </a>
       <a class="app" href="https://almostafa-accounting.github.io/fawateer/">
-        <span class="ico">📁</span>
+        <span class="ico">ف</span>
         <b>فولدرى</b>
         <span>فولدر أونلاين تحفظ فيه فواتيرك وملفاتك من أي جهاز، وكل واحد من فريقك له فولدره الخاص.</span>
         <span class="go">افتح البرنامج</span>
@@ -233,7 +234,7 @@ footer a:hover{color:#f0d47a}
       <a class="chan" href="https://www.facebook.com/almostafaaccounting/">
         <b>Facebook</b>
         <span class="h">almostafaaccounting</span>
-        <span>صفحة المصطفى للمحاسبة — بوستات وتحديثات.</span>
+        <span>صفحة المصطفى للمحاسبة، فيها بوستات وتحديثات.</span>
       </a>
     </div>
   </section>
@@ -241,7 +242,7 @@ footer a:hover{color:#f0d47a}
   <section class="wrap">
     <div class="contact">
       <h2>تواصل معايا</h2>
-      <p>أي سؤال عن البرامج أو الشيتات، أو عايز تجربة لشركتك — ابعت على واتساب وأنا برد بنفسي.</p>
+      <p>أي سؤال عن البرامج أو الشيتات، أو عايز تجربة لشركتك، ابعت على واتساب وأنا برد بنفسي.</p>
       <a class="wa" href="https://wa.me/201553241888">كلمني على واتساب</a>
     </div>
   </section>
@@ -249,7 +250,7 @@ footer a:hover{color:#f0d47a}
 
 <footer>
   <div class="wrap">
-    <p>Al Mostafa for Accounting — المصطفى للمحاسبة</p>
+    <p>Al Mostafa for Accounting | المصطفى للمحاسبة</p>
     <p>
       <a href="#mizan">ميزان برو</a>
       <a href="excel.html">الشيتات</a>
